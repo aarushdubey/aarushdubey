@@ -83,6 +83,7 @@ I am a pre-final year Computer Science student specializing in cloud-native syst
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [LabClarity-AI](https://github.com/aarushdubey/LabClarity-AI) | Research microscopy image enhancement platform featuring Anscombe VST Poisson denoising, Lanczos-4 super-resolution, and Groq LLaMA 3.3-70B biophysical analysis ([Live Demo](https://labclarity-ai.onrender.com)). | Python, OpenCV, Flask, Groq API, Render |
 | [Fair-Conformal-Finance](https://github.com/aarushdubey/fair-conformal-finance) | Research on balancing coverage and set-size equity in financial ML. Submitted to AISTATS 2027. | Python, XGBoost, LightGBM |
 | [Post-Quantum-Secure-Cloud-Storage](https://github.com/aarushdubey/Post-Quantum-Secure-Cloud-Storage-) | A secure storage system implementing quantum-resistant cryptography. (Completed Internship) | C++, Python |
 | [ConvoShield-AI](https://github.com/aarushdubey/ConvoShield-AI) | An AI-powered conversational tool designed for safety and privacy. | JavaScript, AI |

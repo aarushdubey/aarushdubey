@@ -35,7 +35,7 @@ I am a pre-final year Computer Science student specializing in cloud-native syst
 ### ☁️ [CNCF — Meshery](https://github.com/meshery/meshery)
 *Cloud Native Computing Foundation (CNCF) service mesh and cloud-native management plane.*
 
-- **[PR #22926](https://github.com/meshery/meshery/pull/22926) (Merged 🎉)**: `[mesheryctl]` Propagated errors and resolved silent failures and nil dereference panics in component registry publishing with Google Sheets integration; authored comprehensive regression tests in Go.
+- **[PR #22926](https://github.com/meshery/meshery/pull/22926) (Merged)**: `[mesheryctl]` Propagated errors and resolved silent failures and nil dereference panics in component registry publishing with Google Sheets integration; authored comprehensive regression tests in Go.
 - **[PR #22973](https://github.com/meshery/meshery/pull/22973)**: `[mesheryctl]` Prevented empty-slice boundary panics in command suggestions and expanded Levenshtein distance test suites covering typos and Unicode runes.
 - **[PR #22824](https://github.com/meshery/meshery/pull/22824) (Approved)**: `[mesheryctl]` Prevented CLI hang when deleting the active context and normalized `--set` flag behavior.
 - **[PR #22588](https://github.com/meshery/meshery/pull/22588)**: `[mesheryctl]` Enforced consistent timeout configurations across HTTP client operations for improved CLI resilience.
@@ -43,7 +43,7 @@ I am a pre-final year Computer Science student specializing in cloud-native syst
 ### 🤗 [Hugging Face — Transformers](https://github.com/huggingface/transformers)
 *The de facto standard library for state-of-the-art Natural Language Processing and Computer Vision.*
 
-- **[PR #50475](https://github.com/huggingface/transformers/pull/50475) (Merged 🎉)**: `[Models]` Fixed `torch.compile(fullgraph=True)` training across 55 model architectures (Whisper, BART, OPT, Marian, Wav2Vec2) by gating LayerDrop random tensor draws; authored regression tests.
+- **[PR #50475](https://github.com/huggingface/transformers/pull/50475) (Merged)**: `[Models]` Fixed `torch.compile(fullgraph=True)` training across 55 model architectures (Whisper, BART, OPT, Marian, Wav2Vec2) by gating LayerDrop random tensor draws; authored regression tests.
 - **[PR #50416](https://github.com/huggingface/transformers/pull/50416)**: `[Trainer]` Added support for arbitrary Python dataclass objects in `_prepare_input` for complex multi-modal training pipelines.
 - **[PR #50355](https://github.com/huggingface/transformers/pull/50355)**: Propagated `fsdp_config['ignored_modules']` to accelerate FSDP plugin execution.
 - **[PR #49957](https://github.com/huggingface/transformers/pull/49957)**: Diagnosed PIL dimension order inversion and GOT-OCR2 bounding box normalization in `image_utils.py` (resolved upstream in [#50810](https://github.com/huggingface/transformers/pull/50810)).

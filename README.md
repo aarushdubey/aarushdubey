@@ -18,7 +18,7 @@
 
 I am a pre-final year Computer Science student specializing in cloud-native systems, scalable software engineering, and applied machine learning research. As the **Vice President of the Smart Tech Club**, I bridge the gap between academic research and real-world software deployment.
 
-- 🌐 **Open Source**: Active contributor to CNCF ([Meshery](https://github.com/meshery/meshery)) and Hugging Face ([Transformers](https://github.com/huggingface/transformers)).
+- 🌐 **Open Source**: Active contributor to **PyTorch** ([pytorch/pytorch](https://github.com/pytorch/pytorch)), **CNCF** ([Meshery](https://github.com/meshery/meshery)), and **Hugging Face** ([Transformers](https://github.com/huggingface/transformers)).
 - 🔬 **Research**: Author of [FairConformalFinance](https://github.com/aarushdubey/fair-conformal-finance) — Investigating fair conformal classification for financial transactions (targeted for AISTATS 2027).
 - 🎓 **Education**: B.Tech in Computer Science and Engineering, SRM University AP.
 - ⚡ **Philosophy**: Build resilient, high-impact systems that solve hard real-world problems.
@@ -26,6 +26,11 @@ I am a pre-final year Computer Science student specializing in cloud-native syst
 ---
 
 ## 🌐 Open Source Contributions
+
+### 🔥 [PyTorch (`pytorch/pytorch`)](https://github.com/pytorch/pytorch)
+*Meta / Linux Foundation's flagship open-source deep learning framework.*
+
+- **[PR #206926](https://github.com/pytorch/pytorch/pull/206926)**: `[nn]` Hardened `torch.nn.utils.fuse_conv_bn_weights` against silent broadcasting of malformed BatchNorm/bias tensors by enforcing rank and channel-dimension validation; added regression tests in `test/test_nn.py`.
 
 ### ☁️ [CNCF — Meshery](https://github.com/meshery/meshery)
 *Cloud Native Computing Foundation (CNCF) service mesh and cloud-native management plane.*
@@ -41,7 +46,7 @@ I am a pre-final year Computer Science student specializing in cloud-native syst
 - **[PR #50475](https://github.com/huggingface/transformers/pull/50475) (Merged 🎉)**: `[Models]` Fixed `torch.compile(fullgraph=True)` training across 55 model architectures (Whisper, BART, OPT, Marian, Wav2Vec2) by gating LayerDrop random tensor draws; authored regression tests.
 - **[PR #50416](https://github.com/huggingface/transformers/pull/50416)**: `[Trainer]` Added support for arbitrary Python dataclass objects in `_prepare_input` for complex multi-modal training pipelines.
 - **[PR #50355](https://github.com/huggingface/transformers/pull/50355)**: Propagated `fsdp_config['ignored_modules']` to accelerate FSDP plugin execution.
-- **[PR #49957](https://github.com/huggingface/transformers/pull/49957) (Approved)**: Resolved PIL dimension order handling and GOT-OCR2 bounding box normalization in `image_utils.py`.
+- **[PR #49957](https://github.com/huggingface/transformers/pull/49957)**: Diagnosed PIL dimension order inversion and GOT-OCR2 bounding box normalization in `image_utils.py` (resolved upstream in [#50810](https://github.com/huggingface/transformers/pull/50810)).
 
 ---
 
